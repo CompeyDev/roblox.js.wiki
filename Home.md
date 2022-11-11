@@ -28,6 +28,3 @@ Roblox.js is a OpenCloud API wrapper with full TypeScript support. Once installe
 - MessagingService
 
 Functions are named similar to the Lua equivalents and follow a similar structure. Each class is initialized with a universeId and an apiKey from https://create.roblox.com/credentials.
-
-# License 
-[MIT](https://compeydev.mit-license.org) © DevComp - see the [LICENSE.md](LICENSE) file for details.
