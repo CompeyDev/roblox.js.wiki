@@ -2,9 +2,7 @@
 <div align="center">A JavaScript wrapper for the ROBLOX OpenCloud API.</div>
 <p align="center">
 <br>
-<a href="https://npm.im/rblx.js"> <img src="https://img.shields.io/npm/v/rblx.js?color=%23800080" /> </a>
-<a href="https://bundlephobia.com/package/rblx.js@latest"> <img src="https://img.shields.io/bundlephobia/min/rblx.js" /> </a>
-<a href="https://compeydev.mit-license.org"> <img src="https://img.shields.io/npm/l/rblx.js" /> </a>
+<a href="https://npm.im/rblx.js"> <img alt="npm" height="40" src="https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@2/assets/compact/available/npm_vector.svg"> </a>
 
 ---
 
