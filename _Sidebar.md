@@ -1,1 +1,1 @@
-[☕ Support Me](https://github.com/sponsors/CompeyDev)
+<a href="https://github.com/sponsors/CompeyDev"> <img alt="ghsponsors-singular" height="40" src="https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@2/assets/compact/donate/ghsponsors-singular_vector.svg"> </a>
