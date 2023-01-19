@@ -11,16 +11,24 @@ Publishes a message to a provided topic.
 ```js
 const MessagingService = require('rblx.js')
 
-const message = new MessagingService("UNIVERSE_ID", "API_KEY")
+const message = new MessagingService({
+    apiKey: "API_KEY",
+    universeId: "UNIVERSE_ID", 
+    intents: [ "messagingservice" ]
+})
 
 await message.PublishAsync('MessageTopic', 'I am the message body!')
 ```
 
 #### ES6
 ```ts
-import { MessagingService } from 'rblx.js'
+import { MessagingService, ClientIntents } from 'rblx.js'
 
-const message = new MessagingService("UNIVERSE_ID", "API_KEY")
+const message = new MessagingService({
+    apiKey: "API_KEY",
+    universeId: "UNIVERSE_ID", 
+    intents: ClientIntents.MessagingService
+})
 
 await message.PublishAsync('MessageTopic', 'I am the message body!')
 ```

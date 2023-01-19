@@ -9,9 +9,13 @@ GetAsync lets you fetch the value of a particular Key in a datastore.
 
 #### CommonJS
 ```js
-const { Datastore } = require('rblx.js')
+const { Datastore, ClientIntents } = require('rblx.js')
 
-const datastore = new Datastore("UNIVERSE_ID", "API_KEY")
+const datastore = new Datastore({
+    apiKey: "API_KEY",
+    universeId: "UNIVERSE_ID",
+    intents: [ "datastore" ]
+})
 
 await datastore.GetAsync("DATASTORE_NAME", "KEY_NAME")
 
@@ -20,9 +24,13 @@ await datastore.GetAsync("DATASTORE_NAME", "KEY_NAME")
 
 #### ES6
 ```ts
-import { Datastore } from 'rblx.js'
+import { Datastore, ClientIntents } from 'rblx.js'
 
-const datastore = new Datastore("UNIVERSE_ID", "API_KEY")
+const datastore = new Datastore({
+    apiKey: "API_KEY",
+    universeId: "UNIVERSE_ID",
+    intents: ClientIntents.Datastore
+})
 
 await datastore.GetAsync("DATASTORE_NAME", "KEY_NAME")
 
@@ -35,9 +43,13 @@ SetAsync lets you set the value of a particular Key in a datastore.
 
 #### CommonJS
 ```js
-const { Datastore } = require('rblx.js')
+const { Datastore, ClientIntents } = require('rblx.js')
 
-const datastore = new Datastore("UNIVERSE_ID", "API_KEY")
+const datastore = new Datastore({
+    apiKey: "API_KEY",
+    universeId: "UNIVERSE_ID",
+    intents: [ "datastore" ]
+})
 
 await datastore.SetAsync("DATASTORE_NAME", "KEY_NAME", "VALUE")
 
@@ -45,9 +57,13 @@ await datastore.SetAsync("DATASTORE_NAME", "KEY_NAME", "VALUE")
 
 #### ES6
 ```ts
-import { Datastore } from 'rblx.js'
+import { Datastore, ClientIntents } from 'rblx.js'
 
-const datastore = new Datastore("UNIVERSE_ID", "API_KEY")
+const datastore = new Datastore({
+    apiKey: "API_KEY",
+    universeId: "UNIVERSE_ID",
+    intents: ClientIntents.Datastore
+})
 
 await datastore.SetAsync("DATASTORE_NAME", "KEY_NAME", "VALUE")
 ```
@@ -63,7 +79,11 @@ RemoveAsync lets you remove a key from a datastore.
 ```js
 const { Datastore } = require('rblx.js')
 
-const datastore = new Datastore("UNIVERSE_ID", "API_KEY")
+const datastore = new Datastore({
+    apiKey: "API_KEY",
+    universeId: "UNIVERSE_ID",
+    intents: [ "datastore" ]
+})
 
 await datastore.RemoveAsync("DATASTORE_NAME", "KEY_NAME")
 
@@ -72,9 +92,13 @@ await datastore.RemoveAsync("DATASTORE_NAME", "KEY_NAME")
 
 #### ES6
 ```ts
-import { Datastore } from 'rblx.js'
+import { Datastore, ClientIntents } from 'rblx.js'
 
-const datastore = new Datastore("UNIVERSE_ID", "API_KEY")
+const datastore = new Datastore({
+    apiKey: "API_KEY",
+    universeId: "UNIVERSE_ID",
+    intents: ClientIntents.Datastore
+})
 
 await datastore.RemoveAsync("DATASTORE_NAME", "KEY_NAME")
 ```
@@ -86,18 +110,26 @@ ListKeysAsync lets you fetch a list of keys in a datastore.
 
 #### CommonJS
 ```js
-const { Datastore } = require('rblx.js')
+const { Datastore, ClientIntents } = require('rblx.js')
 
-const datastore = new Datastore("UNIVERSE_ID", "API_KEY")
+const datastore = new Datastore({
+    apiKey: "API_KEY",
+    universeId: "UNIVERSE_ID",
+    intents: [ "datastore" ]
+})
 
 await datastore.ListKeysAsync("DATASTORE_NAME")
 ```
 
 #### ES6
 ```ts
-import { Datastore } from 'rblx.js'
+import { Datastore, ClientIntents } from 'rblx.js'
 
-const datastore = new Datastore("UNIVERSE_ID", "API_KEY")
+const datastore = new Datastore({
+    apiKey: "API_KEY",
+    universeId: "UNIVERSE_ID",
+    intents: ClientIntents.Datastore
+})
 
 await datastore.ListKeysAsync("DATASTORE_NAME")
 ```
@@ -108,18 +140,26 @@ ListDataStoresAsync lets you fetch a list of datastores in a universe.
 
 #### CommonJS
 ```js
-const { Datastore } = require('rblx.js')
+const { Datastore, ClientIntents } = require('rblx.js')
 
-const datastore = new Datastore("UNIVERSE_ID", "API_KEY")
+const datastore = new Datastore({
+    apiKey: "API_KEY",
+    universeId: "UNIVERSE_ID",
+    intents: [ "datastore" ]
+})
 
 await datastore.ListDataStoresAsync()
 ```
 
 #### ES6
 ```ts
-import { Datastore } from 'rblx.js'
+import { Datastore, ClientIntents } from 'rblx.js'
 
-const datastore = new Datastore("UNIVERSE_ID", "API_KEY")
+const datastore = new Datastore({
+    apiKey: "API_KEY",
+    universeId: "UNIVERSE_ID",
+    intents: ClientIntents.Datastore
+})
 
 await datastore.ListDataStoresAsync()
 ```
@@ -134,9 +174,13 @@ GetVersionAsync lets you fetch a key from its version.
 #### CommonJS
 
 ```js
-const { Datastore } = require('rblx.js')
+const { Datastore, ClientIntents } = require('rblx.js')
 
-const datastore = new Datastore("UNIVERSE_ID", "API_KEY")
+const datastore = new Datastore({
+    apiKey: "API_KEY",
+    universeId: "UNIVERSE_ID",
+    intents: [ "datastore" ]
+})
 
 await datastore.GetVersionAsync("DATASTORE_NAME", "KEY_NAME", "08DA9790C75527F0.0000000011.08DA9798C9BEB578.01")
 ```
@@ -144,9 +188,13 @@ await datastore.GetVersionAsync("DATASTORE_NAME", "KEY_NAME", "08DA9790C75527F0.
 #### ES6
 
 ```ts
-import { Datastore } from 'rblx.js'
+import { Datastore, ClientIntents } from 'rblx.js'
 
-const datastore = new Datastore("UNIVERSE_ID", "API_KEY")
+const datastore = new Datastore({
+    apiKey: "API_KEY",
+    universeId: "UNIVERSE_ID",
+    intents: ClientIntents.Datastore
+})
 
 await datastore.GetVersionAsync("DATASTORE_NAME", "KEY_NAME", "08DA9790C75527F0.0000000011.08DA9798C9BEB578.01")
 ```
@@ -159,18 +207,26 @@ IncrementAsync increments a key with an integer value by the given value.
 #### CommonJS
 
 ```js
-const { Datastore } = require('rblx.js')
+const { Datastore, ClientIntents } = require('rblx.js')
 
-const datastore = new Datastore("UNIVERSE_ID", "API_KEY")
+const datastore = new Datastore({
+    apiKey: "API_KEY",
+    universeId: "UNIVERSE_ID",
+    intents: [ "datastore" ]
+})
 
 await datastore.IncrementAsync("DATASTORE_NAME", "KEY_NAME", 3)
 ```
 
 #### ES6
 ```ts
-import { Datastore } from 'rblx.js'
+import { Datastore, ClientIntents } from 'rblx.js'
 
-const datastore = new Datastore("UNIVERSE_ID", "API_KEY")
+const datastore = new Datastore({
+    apiKey: "API_KEY",
+    universeId: "UNIVERSE_ID",
+    intents: ClientIntents.Datastore
+})
 
 await datastore.IncrementAsync("DATASTORE_NAME", "KEY_NAME", 3)
 ```
